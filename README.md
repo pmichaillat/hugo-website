@@ -1,6 +1,6 @@
 # Minimalist Hugo Template for Academic Websites
 
-This repository contains a [Hugo](https://github.com/gohugoio/hugo) template to create a personal academic website. The template uses the [PaperMod theme](https://github.com/adityatelange/hugo-PaperMod) but modifies it in various ways to be more minimalist and better suited for academic websites. The website is hosted on [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages).
+This repository contains a [Hugo](https://github.com/gohugoio/hugo) template to create a personal academic website. The template starts from the [PaperMod theme](https://github.com/adityatelange/hugo-PaperMod) but modifies it in various ways to be more minimalist and better suited for academic websites. The website is hosted on [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages).
 
 ## Documentation
 
@@ -20,18 +20,20 @@ The website produced by the template can be viewed at https://pascalmichaillat.o
   - Click "Use this template" and then "Create a new repository" at the top of the repository.
   - Once the new repository is created on your GitHub account, open GitHub Desktop and click "File" and then "Clone repository". Find the newly created repository under the "GitHub.com" tab and clone it.
 - Update the `baseURL` parameter in `config.yml` with the website URL that you plan to use. By default the URL is `https://username.github.io`.
+- Update the other fields in `config.yml` so they work for your website.
+- Start editing the Markdown files in the `\content` folder to replace the boilerplate content with the content of your paper.
 
 ### On your GitHub account
 
 - The first time that you push your repository to GitHub, you need to allow GitHub Actions and GitHub Pages so the website can be built and deployed to GitHub Pages.
-- The first step is to [ask GitHub to publish the website with a GitHub Action](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-with-a-custom-github-actions-workflow). GitHub offers a ready-made action to publish a Hugo website, called `Deploy Hugo site to Pages`. This action must be enabled in the [Pages Settings](https://github.com/pmichaillat/hugo-website/settings/pages) of your GitHub repository. You can view the workflow triggered by the action in the `.github/workflows/hugo.yml` file.
-- Once the GitHub Actions are enabled, GitHub will build and publish the website as soon as the repository is updated.
+- Then, [ask GitHub to publish the website with a GitHub Action](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-with-a-custom-github-actions-workflow). GitHub offers a ready-made action to publish a Hugo website, called `Deploy Hugo site to Pages`. This action must be enabled in the Pages Settings of your GitHub repository. You can view the workflow triggered by the action in the `.github/workflows/hugo.yml` file.
+- Once the GitHub Action is set up, GitHub will build and publish the website as soon as the repository is updated.
 
 ## Usage
 
 ### Local development
 
-Navigate to the website directory (`cd`) and run in the terminal:
+Navigate to the website directory and run in the terminal:
 
 ```bash
 hugo server
