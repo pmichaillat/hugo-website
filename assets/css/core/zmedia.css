@@ -1,0 +1,103 @@
+/* Adjust style for phone screens (portrait and landscape) */
+
+@media screen and (max-width: 768px) {
+
+    /* Theme */
+
+    :root {
+        --gap: 16px;
+        --content-gap: 18px;
+        --header-height: 44px;
+        --content-size: 1rem;
+        --meta-size: 0.95rem;
+        --entry-size: var(--meta-size);
+        --margin-left: 20px;
+    }
+
+    /* Profile mode */
+
+    .profile .profile_inner h1 {
+        font-size: 2rem;
+    }
+
+    .profile img {
+        transform: scale(0.85);
+    }
+
+    .social-icons a svg {
+        width: 1.5rem;
+        height: auto;
+    }
+
+    .page-header h1 {
+        font-size: 1.25rem;
+    }
+
+    /* List of posts */
+
+    .entry-header h1,
+    .entry-header h2 {
+        font-size: 1.125rem;
+    }
+
+    /* Single post */
+
+    .post-title {
+        font-size: 1.8rem;
+    }
+
+    .post-content h2 {
+        font-size: 1.25rem;
+    }
+
+    .post-content h5 {
+        font-size: 0.75rem;
+    }
+
+    .toc {
+        margin: var(--hr-gap) 0;
+    }
+
+    /* 404 */
+
+    .not-found h1 {
+        font-size: 1.5rem;
+    }
+
+    .archive-month {
+        flex-direction: column;
+    }
+
+    .archive-year {
+        margin-top: 22px;
+    }
+
+    /* Footer */
+
+    .footer {
+        padding: calc((var(--footer-height) - var(--gap) - 10px) / 2) var(--gap);
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .list .top-link {
+        transform: translateY(-5rem);
+    }
+}
+
+@media screen and (max-width: 340px) {
+    .share-buttons {
+        justify-content: unset;
+    }
+}
+
+@media (prefers-reduced-motion) {
+    .terms-tags a:active,
+    .button:active,
+    .post-entry:active,
+    .top-link,
+    #searchResults .focus,
+    #searchResults li:active {
+        transform: none;
+    }
+}

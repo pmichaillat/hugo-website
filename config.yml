@@ -115,7 +115,8 @@ markup:
             unsafe: true
     highlight:
         guessSyntax: true
-        style: autumn 
+        noClasses: false
+        style: xcode 
     tableOfContents:
         endLevel: 2
         ordered: false

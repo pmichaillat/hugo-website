@@ -8,6 +8,7 @@
 {{- $pages = site.RegularPages }}
 {{- end }}
 
+{{- /* Entries grouped by year, then month */ -}}
 {{- range $pages.GroupByPublishDate "2006" }}
 {{- if ne .Key "0001" }}
 <div class="archive-year">
@@ -16,6 +17,7 @@
     <a class="archive-header-link" href="#{{ $year }}">
       {{- $year -}}
     </a>
+  </h2>
   {{- range .Pages.GroupByDate "January" }}
   <div class="archive-month">
     <h3 class="archive-month-header" id="{{ $year }}-{{ .Key }}">

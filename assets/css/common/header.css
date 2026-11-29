@@ -1,3 +1,11 @@
+/* Style header */
+
+.header {
+    border-bottom: 1px solid var(--border);
+}
+
+/* Navigation */
+
 .nav {
     display: flex;
     flex-wrap: wrap;
@@ -18,13 +26,15 @@
     margin: auto var(--gap);
 }
 
+/* Website logo */
+
 .logo {
     flex-wrap: inherit;
 }
 
 .logo a {
-    font-size: var(--headersize);
-    font-weight: var(--semibold);
+    font-size: var(--header-size);
+    font-weight: normal;
 }
 
 .logo a img, .logo a svg {
@@ -35,6 +45,8 @@
     border-radius: 6px;
     margin-inline-end: 8px;
 }
+
+/* Theme toggle */
 
 button#theme-toggle {
     font-size: 20px;
@@ -50,6 +62,8 @@ body:not(.dark) #sun {
     display: none;
 }
 
+/* Navigation menu */
+
 #menu {
     list-style: none;
     word-break: keep-all;
@@ -62,7 +76,7 @@ body:not(.dark) #sun {
 }
 
 #menu a {
-    font-size: var(--headersize);
+    font-size: var(--header-size);
     font-weight: 400;
 }
 

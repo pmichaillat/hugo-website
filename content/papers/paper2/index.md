@@ -12,16 +12,15 @@ cover:
 editPost:
     URL: "https://github.com/pmichaillat/hugo-website"
     Text: "Journal of Canine Science"
+buttons:
+    - name: Paper
+      url: paper2.pdf
+    - name: Appendix
+      url: appendix2.pdf
+    - name: Code & data
+      url: https://github.com/pmichaillat/wunk-model
 
 ---
-
----
-
-##### Download
-
-+ [Paper](paper2.pdf)
-+ [Online appendix](appendix2.pdf)
-+ [Code and data](https://github.com/pmichaillat/wunk-model)
 
 ---
 

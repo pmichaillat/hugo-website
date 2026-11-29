@@ -47,6 +47,8 @@ tempor incididunt ut labore et dolore magna aliqua.
     
 Sunt in culpa qui officia deserunt mollit anim id est laborum.
 
+---
+
 ## Part 1: Review of Romance languages
 
 This section reviews Romance languages. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
@@ -69,6 +71,8 @@ proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 + [Paper 2](https://pascalmichaillat.org/2.pdf) – This paper builds on the first one.
 + [Paper 3](https://pascalmichaillat.org/4.pdf) – This paper is more complex.
 
+---
+
 ## Part 2: Portugese irregular verbs
 
 This section introduces Portugese irregular verbs. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
@@ -88,6 +92,7 @@ This section introduces Portugese irregular verbs. Lorem ipsum dolor sit amet, c
 + [Paper 4](https://pascalmichaillat.org/3.pdf) – This paper computes things. (Details about the simulations are presented in the paper's [online appendix](https://pascalmichaillat.org/3a.pdf).)
 + [Paper 5](https://pascalmichaillat.org/5.pdf) – This paper proves things. (The paper's [online appendix](https://pascalmichaillat.org/5a.pdf) contains long proofs and extensions of the results.)
 
+---
 
 ## Part 3: Spanish irregular verbs
 
@@ -108,6 +113,8 @@ This section quickly discusses irregular verbs in Spanish. Lorem ipsum dolor sit
 
 + [Paper 8](https://pascalmichaillat.org/12.pdf)
 + [Paper 9](https://pascalmichaillat.org/13.pdf)
+
+---
 
 ## Conclusion
 

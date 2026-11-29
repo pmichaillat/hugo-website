@@ -12,16 +12,15 @@ cover:
 editPost:
     URL: "https://github.com/pmichaillat/hugo-website"
     Text: "Journal of Oleic Science"
+buttons:
+    - name: Paper
+      url: paper1.pdf
+    - name: Appendix
+      url: appendix1.pdf
+    - name: Code & data
+      url: https://github.com/pmichaillat/feru
 
 ---
-
----
-
-##### Download
-
-+ [Paper](paper1.pdf)
-+ [Online appendix](appendix1.pdf)
-+ [Code and data](https://github.com/pmichaillat/feru)
 
 ---
 

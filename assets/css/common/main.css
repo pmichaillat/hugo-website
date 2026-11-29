@@ -1,3 +1,5 @@
+/* Style generic page */
+
 .main {
     position: relative;
     min-height: calc(100vh - var(--header-height) - var(--footer-height));
@@ -7,7 +9,8 @@
 }
 
 .page-header h1 {
-    font-size: var(--h1size);
+    font-size: 1.5rem;
+    line-height: var(--title-height);
 }
 
 .pagination {
@@ -27,6 +30,8 @@
     margin-inline-start: auto;
 }
 
+/* Social icons */
+
 .social-icons a {
     display: inline-flex;
     padding: 10px 14px 10px 0px;
@@ -40,6 +45,8 @@
 .social-icons a:hover {
     color: var(--darkcolor);
 }
+
+/* Code block */
 
 code {
     direction: ltr;
@@ -57,20 +64,47 @@ pre {
     position: relative;
 }
 
+/* Button to copy code */
+
 .copy-code {
-    display: none;
     position: absolute;
-    top: 4px;
-    right: 4px;
-    color: rgba(255, 255, 255, 0.8);
-    background: rgba(78, 78, 78, 0.8);
-    border-radius: var(--radius);
-    padding: 0 5px;
-    font-size: 14px;
-    user-select: none;
+    top: 0.5em;
+    right: 0.5em;
+    background: none;
+    border: none;
+    padding: 0.25em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    color: var(--secondary);
+    transition: opacity 0.15s ease-in-out;
 }
 
-div.highlight:hover .copy-code,
+/* When users activate the code block, show the icon */
+
+.highlight:hover .copy-code,
 pre:hover .copy-code {
+    opacity: 1;
+}
+
+/* When users hover the icon itself, switch color */
+
+.copy-code:hover {
+    color: var(--darkcolor);
+}
+
+.dark .copy-code:hover {
+    color: var(--primary);
+}
+
+.copy-code.copied {
+    color: var(--secondary);
+}
+
+.copy-code svg {
     display: block;
+    width: 1em;
+    height: 1em;
 }

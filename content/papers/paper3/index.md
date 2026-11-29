@@ -12,15 +12,13 @@ cover:
 editPost:
     URL: "https://github.com/pmichaillat/hugo-website"
     Text: "Journal of Socio-Experimental Psychology"
+buttons:
+    - name: Paper
+      url: paper3.pdf
+    - name: Code & data
+      url: https://github.com/pmichaillat/michez-rule
 
 ---
-
----
-
-##### Download
-
-+ [Paper](paper3.pdf)
-+ [Raw data](https://github.com/pmichaillat/michez-rule)
 
 ---
 

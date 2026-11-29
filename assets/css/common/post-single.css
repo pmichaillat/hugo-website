@@ -1,11 +1,19 @@
+/* Style single page */
+
+/* Header */
+
 .page-header,
 .post-header {
-    margin: 24px auto var(--content-gap) auto;
+    margin: var(--gap) auto var(--content-gap);
 }
 
+/* Title */
+
 .post-title {
-    margin-bottom: 20px;
-    font-size: 36px;
+    margin-bottom: var(--content-gap);
+    font-size: 2.4rem;
+    font-weight: bold;
+    line-height: var(--title-height);
 }
 
 .post-description {
@@ -13,10 +21,16 @@
     margin-bottom: 5px;
 }
 
-.post-meta,
+/* Metadata */
+
+.post-meta {
+    color: var(--content);
+    font-size: var(--meta-size);
+}
+
 .breadcrumbs {
     color: var(--secondary);
-    font-size: 15px;
+    font-size: var(--meta-size);
 }
 
 .post-meta .i18n_list li {
@@ -26,57 +40,89 @@
     box-shadow: 0 1px 0 var(--secondary);
 }
 
+/* Content */
+
 .post-content {
     color: var(--content);
-    line-height: var(--lineheight);
-    font-size: var(--textsize);
+    line-height: var(--line-height);
+    font-size: var(--content-size);
+}
+
+/* Headings */
+
+.post-content h1,
+.post-content h2,
+.post-content h3,
+.post-content h4,
+.post-content h5,
+.post-content h6 {
+    line-height: var(--title-height);
+}
+
+.post-content h1,
+.post-content h2,
+.post-content h3 {
+    font-weight: bold;
 }
 
 .post-content h3,
 .post-content h4,
 .post-content h5,
 .post-content h6 {
-    margin: 24px 0 16px;
+    margin: var(--content-gap) 0;
 }
 
 .post-content h1 {
     margin: 40px auto 32px;
-    font-size: 40px;
+    font-size: 2.4rem;
 }
 
 .post-content h2 {
-    margin: 32px auto 24px;
-    font-size: 24px;
+    margin: var(--hr-gap) 0 var(--content-gap);
+    font-size: 1.5rem;
 }
 
 .post-content h3 {
-    font-size: 19px;    
+    font-size: var(--content-size);
 }
 
 .post-content h4 {
-    font-size: 15px;    
+    font-size: var(--meta-size);
+    color: var(--secondary);
     font-weight: var(--semibold);
-    text-transform: uppercase;
-    color: var(--gray);
 }
 
 .post-content h5 {
-    font-size: 14px;
+    font-size: 0.85rem;
     font-weight: var(--semibold);
     text-transform: uppercase;
-    color: var(--gray);
-}
-
-.post-content h6 {
-    font-size: var(--footersize);
     color: var(--secondary);
 }
 
+.post-content h6 {
+    font-size: 0.85rem;
+    font-weight: var(--semibold);
+    text-transform: uppercase;
+    color: var(--tertiary);
+}
+
+/* Links */
+
 .post-content a,
-.post-meta a,
+.post-meta a {
+    text-decoration: underline;
+    text-decoration-color: var(--darkcolor);
+    text-decoration-skip-ink: auto;
+    text-underline-offset: 2px;
+    color: currentColor;
+}
+
 .toc a:hover {
-    box-shadow: 0 2px 0 var(--darkcolor);
-    color: currentColor; 
+    text-decoration: underline;
+    text-decoration-color: var(--darkcolor);
+    text-decoration-skip-ink: auto;
+    text-underline-offset: 2px;
+    color: currentColor;
 }
 
 .post-content a code {
@@ -97,10 +143,12 @@
     margin-bottom: var(--content-gap);
 }
 
+/* Ordered and unordered lists */
+
 .post-content ol,
 .post-content ul {
-    padding-inline-start: 20px;
-    margin-left: var(--marginleft); 
+    padding-inline-start: var(--content-gap);
+    margin-left: var(--margin-left); 
 }
 
 .post-content li {
@@ -137,6 +185,8 @@
     margin-top: 10px;
 }
 
+/* Table */
+
 .post-content table {
     margin-bottom: var(--content-gap);
 }
@@ -144,32 +194,38 @@
 .post-content table th,
 .post-content table:not(.highlighttable, .highlight table, .gist .highlight) td {
     min-width: 80px;
-    padding: 8px 5px;
-    line-height: var(--lineheight);
-    border-bottom: 1px solid var(--border);
+    padding: 12px 8px;
+    line-height: var(--line-height);
+    border-bottom: 1px solid var(--archive);
 }
 
 .post-content table th {
     text-align: start;
-    font-size: 14px;
+    font-size: 0.9rem;
     font-weight: var(--semibold);
     text-transform: uppercase;
-    color: var(--gray);
-    border-bottom: 2px solid var(--tertiary);
+    color: var(--secondary);
+    border-bottom: 2px solid var(--archive);
+}
+
+.post-content table:not(.highlighttable, .highlight table, .gist .highlight) tr:last-child td {
+    border-bottom: 0;
 }
 
 .post-content table:not(.highlighttable) td code:only-child {
     margin: auto 0;
 }
 
+/* Code */
+
 .post-content .highlight table {
-    border-radius: var(--radius);
+    border-radius: var(--radius-code);
 }
 
 .post-content .highlight:not(table) {
     margin: 10px auto;
     background: var(--code-block-bg) !important;
-    border-radius: var(--radius);
+    border-radius: var(--radius-code);
     direction: ltr;
 }
 
@@ -183,6 +239,7 @@
 
 .post-content .highlight pre {
     margin: 0;
+    background-color: var(--code-block-bg) !important;
 }
 
 .post-content .highlighttable {
@@ -203,41 +260,50 @@
 }
 
 .post-content code {
-    margin: auto 4px;
-    padding: 4px 6px;
-    font-size: 0.78em;
-    line-height: var(--lineheight);
+    margin: auto 1px;
+    padding: 3px 3px;
+    font-size: 0.85rem;
+    line-height: var(--line-height);
     background: var(--code-bg);
-    border-radius: 2px;
+    border-radius: var(--radius-code);
 }
 
 .post-content pre code {
     display: grid;
     margin: auto 0;
-    padding: 10px;
-    color: var(--secondary);
-    border-radius: var(--radius);
+    padding: var(--content-gap);
+    border-radius: var(--radius-code);
     overflow-x: auto;
     word-break: break-all;
 }
 
+/* Quotes */
+
 .post-content blockquote {
-    margin: 20px 0;
-    padding: 0 20px;
-    color: var(--secondary);    
-    border-inline-start: 6px solid var(--tertiary);
+    margin: var(--content-gap) 0;
+    padding: 0 17px;
+    color: var(--secondary);
+    border-inline-start: 3px solid var(--archive);
 }
 
+/* Horizontal line */
+
 .post-content hr {
-    margin: 30px 0;
-    height: 2px;
-    background: var(--tertiary);
+    margin: var(--hr-gap) 0;
+    height: 1px;
+    background: var(--border);
     border: 0;
 }
 
+/* Frames */
+
 .post-content iframe {
     max-width: 100%;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
 }
+
+/* Images */
 
 .post-content img {
     border-radius: 4px;
@@ -265,8 +331,10 @@
     font-weight: normal;
 }
 
+/* Table of content */
+
 .toc {
-    margin: 0 2px 20px 2px;
+    margin: var(--hr-gap) 3px;
     border: 1px solid var(--border);
     background: var(--code-bg);
     border-radius: var(--radius);
@@ -281,37 +349,25 @@
     background: var(--entry);
 }
 
-.toc details summary {
-    cursor: zoom-in;
-    margin-inline-start: 10px;
-    user-select: none;
-}
-
-.toc details[open] summary {
-    cursor: zoom-out;
-}
-
 .toc .details {
-    display: inline;
+    display: block;
     font-weight: var(--semibold);
     text-transform: uppercase;
-    font-size: 15px;
+    font-size: 0.9rem;
+    margin: 0 calc(var(--margin-left) - 10px) 0.5em;
 }
 
 .toc .inner {
-    margin: 5px 20px 0;
-    padding: 0 10px;
-    opacity: 0.9;
-    font-size: 16px;
+    margin: 0 calc(var(--margin-left) - 12px);
+    padding: 0 var(--content-gap) 10px;
+    font-size: var(--meta-size);
 }
 
 .toc li ul {
     margin-inline-start: var(--gap);
 }
 
-.toc summary:focus {
-    outline: 0;
-}
+/* Footer */
 
 .post-footer {
     margin-top: 60px;
@@ -320,6 +376,8 @@
 .post-footer>* {
     margin-bottom: 10px;
 }
+
+/* Tags */
 
 .post-tags {
     display: flex;
@@ -343,13 +401,16 @@
     display: block;
     padding: 0 10px;
     color: var(--secondary);
-    font-size: 16px;
+    font-size: var(--meta-size);
     line-height: 32px;
     background: var(--code-bg);
+    border: 1px solid var(--border);
+    transition: all 0.15s ease-in-out;
 }
 
 .post-tags a:hover {
     background: var(--lightcolor);
+    border: 1px solid var(--darkcolor);
 }
 
 .paginav a:hover {
@@ -374,6 +435,8 @@
     margin-inline-end: 12px;
 }
 
+/* Anchors */
+
 h1:hover .anchor,
 h2:hover .anchor,
 h3:hover .anchor,
@@ -390,8 +453,8 @@ h6:hover .anchor {
 
 .paginav {
     display: flex;
-    line-height: var(--lineheight);
-    font-size: var(--footersize);
+    line-height: var(--line-height);
+    font-size: var(--entry-size);
 }
 
 .paginav a {
@@ -423,6 +486,8 @@ h6:hover .anchor {
     text-align: left;
 }
 
+/* Misc */
+
 h1>a>svg {
     display: inline;
 }
@@ -432,10 +497,13 @@ img.in-text {
     margin: auto;
 }
 
+/* Footnotes */
+
 a[href^="#fn:"], a[href^="#fnref:"] {
-     box-shadow: 0 0px 0 var(--darkcolor);
+    text-decoration: none;
 }
 
 a[href^="#fn:"]:hover, a[href^="#fnref:"]:hover {
+    text-decoration: none;
     color: var(--darkcolor);
 }

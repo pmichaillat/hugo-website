@@ -1,10 +1,13 @@
+/* Style footer */
+
 .footer,
 .top-link {
-    font-size: var(--footersize);
+    font-size: 0.8125rem;
     color: var(--secondary);
 }
 
 .footer {
+    border-top: 1px solid var(--border);
     margin: auto;
     padding: calc((var(--footer-height) - var(--gap)) / 2) var(--gap);
     text-align: center;
@@ -26,8 +29,10 @@
 }
 
 .footer a:hover {
-    border-bottom: 2px solid var(--darkcolor);
+    border-bottom: 1px solid var(--darkcolor);
 }
+
+/* Top link */
 
 .top-link {
     visibility: hidden;

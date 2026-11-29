@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex, nofollow">
 {{- end }}
 
-{{- /* Title */}}
+{{- /* Build page title, allowing for 404 page */ -}}
 <title>
   {{- if eq .Kind "404" -}}
     404: Page not found | {{ .Site.Title }}

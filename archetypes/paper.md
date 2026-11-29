@@ -15,16 +15,15 @@ cover:
 editPost:
     URL: "https://doi.org/paper_doi"
     Text: "Journal/Repository Name"
+buttons:
+    - name: Paper
+      url: paper.pdf
+    - name: Appendix
+      url: appendix.pdf
+    - name: Code & data
+      url: https://github.com/paper_repo
 
 ---
-
----
-
-##### Download:
-
-- [Paper](paper.pdf)
-- [Online appendix](appendix.pdf)
-- [Code and data](https://github.com/paper_repo)
 
 ---
 
