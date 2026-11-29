@@ -20,8 +20,8 @@ The website produced by the template can be viewed at https://pascalmichaillat.o
   - Click "Use this template" and then "Create a new repository" at the top of the repository.
   - Once the new repository is created on your GitHub account, open GitHub Desktop and click "File" and then "Clone repository". Find the newly created repository under the "GitHub.com" tab and clone it.
 - Update the `baseURL` parameter in `config.yml` with the website URL that you plan to use. By default the URL is `https://username.github.io`.
-- Update the other fields in `config.yml` so they work for your website.
-- Start editing the Markdown files in the `\content` folder to replace the boilerplate content with the content of your paper.
+- Update the other fields in `config.yml` to specify the structure of your website.
+- Start editing the Markdown files in the `content` folder to replace the boilerplate content with the content of your website.
 
 ### On your GitHub account
 
